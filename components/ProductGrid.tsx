@@ -102,7 +102,7 @@ export default function ProductGrid() {
                     src={asset(product.image)}
                     alt={product.name}
                     fill
-                    sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw"
+                    sizes="(max-width: 760px) 46vw, 31vw"
                     style={{ objectPosition: product.position ?? "center" }}
                   />
                   {product.badge && <span className="product-card__badge">{product.badge}</span>}

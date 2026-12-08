@@ -3909,13 +3909,13 @@ address {
   }
 
   .hero {
-    min-height: 620px;
-    max-height: 830px;
-    height: calc(100svh - 71px);
+    height: min(660px, calc(100svh - 71px));
+    min-height: 580px;
+    max-height: 660px;
   }
 
   .hero__title {
-    top: 13%;
+    top: 10%;
     gap: 0.16em;
     font-size: clamp(2.9rem, 17vw, 6.5rem);
     line-height: 0.8;
@@ -3923,21 +3923,22 @@ address {
 
   .hero__banner {
     width: 94vw;
-    height: 39%;
-    bottom: 5.5%;
-    border-radius: 22px;
+    height: 42%;
+    bottom: 15%;
+    border-radius: 24px;
   }
 
   .hero__hiker {
-    top: 22%;
-    height: 84%;
+    top: auto;
+    bottom: 15%;
+    height: 54%;
   }
 
   .hero__kicker {
     top: 4.2%;
     gap: 8px;
-    font-size: 7.5px;
-    letter-spacing: 0.16em;
+    font-size: 8px;
+    letter-spacing: 0.14em;
   }
 
   .hero__kicker-long {
@@ -3953,7 +3954,7 @@ address {
   }
 
   .hero__actions {
-    bottom: 6.5%;
+    bottom: 22px;
     height: 44px;
   }
 
@@ -4159,6 +4160,30 @@ address {
   }
 }
 
+@media (min-width: 481px) and (max-width: 760px) {
+  .hero {
+    height: min(720px, calc(100svh - 71px));
+    min-height: 660px;
+    max-height: 720px;
+  }
+
+  .hero__banner {
+    width: min(88vw, 560px);
+    height: 42%;
+    bottom: 15%;
+  }
+
+  .hero__hiker {
+    top: auto;
+    bottom: 15%;
+    height: 56%;
+  }
+
+  .hero__actions {
+    bottom: 26px;
+  }
+}
+
 @media (max-width: 620px) {
   .brand__type strong {
     font-size: 14.5px;
@@ -4170,24 +4195,72 @@ address {
   }
 
   .product-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 12px;
   }
 
   .product-card__media {
-    aspect-ratio: 0.9;
+    aspect-ratio: 0.86;
+  }
+
+  .product-card__badge,
+  .product-card__rent {
+    top: 8px;
+    padding: 5px 8px;
+    font-size: clamp(6.5px, 1.15vw, 7.5px);
+  }
+
+  .product-card__badge {
+    left: 8px;
+  }
+
+  .product-card__rent {
+    right: 8px;
+  }
+
+  .product-card__add {
+    right: 8px;
+    bottom: 8px;
+    min-height: clamp(32px, 5.8vw, 36px);
+    padding: 0 clamp(10px, 1.7vw, 13px);
+    font-size: clamp(8px, 1.35vw, 9px);
+    gap: 4px;
   }
 
   .product-card__info {
-    padding-top: 13px;
+    padding-top: clamp(11px, 1.6vw, 14px);
   }
 
   .product-card__info h3 {
-    font-size: 1.5rem;
+    margin-top: 4px;
+    font-size: clamp(1.05rem, 3.4vw, 1.35rem);
+  }
+
+  .product-card__meta {
+    gap: 6px;
+    font-size: clamp(6.5px, 1.15vw, 7.5px);
+    letter-spacing: 0.09em;
   }
 
   .product-card__meta span:last-child {
-    max-width: 62%;
+    display: none;
+  }
+
+  .product-card__price {
+    margin-top: 5px;
+    gap: 4px;
+  }
+
+  .product-card__price strong {
+    font-size: clamp(12.5px, 2.3vw, 15px);
+  }
+
+  .product-card__price strong small {
+    font-size: 7px;
+  }
+
+  .product-card__price > span {
+    font-size: 8px;
   }
 
   .story-stats {
@@ -4333,31 +4406,32 @@ address {
   }
 
   .hero {
-    height: calc(100svh - 65px);
-    min-height: 600px;
-    max-height: 780px;
+    height: min(660px, calc(100svh - 65px));
+    min-height: 580px;
+    max-height: 660px;
   }
 
   .hero__title {
-    top: 13%;
+    top: 10%;
     gap: 0.15em;
     font-size: clamp(2.7rem, 17vw, 5rem);
   }
 
   .hero__banner {
     width: 94vw;
-    height: 39%;
-    bottom: 5.5%;
-    border-radius: 18px;
+    height: 42%;
+    bottom: 15%;
+    border-radius: 22px;
   }
 
   .hero__hiker {
-    top: 22%;
-    height: 84%;
+    top: auto;
+    bottom: 15%;
+    height: 54%;
   }
 
   .hero__actions {
-    bottom: 6.2%;
+    bottom: 22px;
   }
 
   .hero__cta {
@@ -4483,18 +4557,6 @@ address {
 
   .product-toolbar {
     margin-bottom: 20px;
-  }
-
-  .product-card__media {
-    aspect-ratio: 0.92;
-  }
-
-  .product-card__meta {
-    font-size: 7.2px;
-  }
-
-  .product-card__meta span:last-child {
-    max-width: 58%;
   }
 
   .escape-media {
